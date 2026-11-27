@@ -39,3 +39,6 @@ body.academy-theme{color-scheme:light;--fg:#183653;--muted:#526b81;--accent:#176
 
 /* Master Teacher */
 .mt-rule{border-color:#9bbddd}.mt-feedback{background:#e5f3ff;color:#183653;border:1px solid #a9c7d7;border-radius:12px;padding:12px;line-height:1.55}.mt-visual{animation:int-enter .35s ease-out}.mt-rule .ac-options button{min-height:48px}@media(prefers-reduced-motion:reduce){.mt-visual{animation:none}}
+
+/* Adaptive Learning 2.3 */
+.ac-card details .pro-result,.ac-card .pro-result{min-width:0}.pro-result small{flex-basis:100%;line-height:1.5;color:#526b81}.academy-theme details.ac-card summary{cursor:pointer;line-height:1.4;padding:6px 0}.academy-theme details.ac-card summary:focus-visible{outline:3px solid #c18b2e;outline-offset:3px}
