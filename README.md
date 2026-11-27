@@ -1,4 +1,4 @@
-# Mise 100 – Přijímačky 2027 | v1.3.0 CERMAT Training Academy
+# Mise 100 – Přijímačky 2027 | v1.4.0 Personal Coach
 
 Samostatná statická webová aplikace pro žáky 9. třídy. 630 vlastních úloh (502 matematických a 128 českých; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
@@ -38,3 +38,7 @@ Osm originálních českých testů CERMAT z roku 2026 pro čtyřleté obory (ob
 ## Training Academy 1.3
 
 24 krátkých lekcí ve dvou cestách, 5 úloh na lekci. 4/5 samostatně správně = 2 hvězdy a odemčení další lekce, 5/5 = 3 hvězdy. Denní cíl 1–3 lekce, opakování chyb ihned a správných samostatných odpovědí po 1/3/7/14 dnech. 36 nových vlastních úloh v akademické bance, celkem 666 včetně původních 630. ANO/NE, přiřazování, řazení, krátké textové a číselné odpovědi, dílčí body, souřadnicová síť. Vlastní bodování, nikoli autentické CERMAT; plné rýsování a automatické hodnocení postupu nejsou implementovány. Pomocný záznamový arch pro 8 originálních testů uchovává poznámky lokálně, nikoli automatické hodnocení. Oficiální požadavky https://prijimacky.cermat.gov.cz/menu/specifikace-pozadavku-k-jpz.html . Zachována data, XP i modelové testy.
+
+## Personal Coach 1.4
+
+Miko: original animated SVG robot with idle, wave, think, happy and supportive states; respects prefers-reduced-motion. Local rule-based recommendations from at least five responses, recent independent performance, overdue review and selected subject focus. Editable 10/20/30 minute daily plan (rolling seven days to 12 April 2027; test sessions separate), 12 worked mini-lessons, targeted five-question practice without bypassing academy unlocks, two more difficult fixed model variants C/D with 16 mathematics or 30 Czech questions and 50 points per subject, checkpoint history and same-variant comparisons. Original CERMAT materials and prior XP/history remain separate and preserved. No generative AI, no admissions prediction; fixed variants can be learned through repetition. Local data only. Browser/PWA runtime must be verified after deployment.
