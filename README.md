@@ -1,4 +1,4 @@
-# Mise 100 – Přijímačky 2027 | v1.5.0 Adventure World
+# Mise 100 – Přijímačky 2027 | v1.6.0 Miko Learning Intelligence
 
 Samostatná statická webová aplikace pro žáky 9. třídy. 1 002 vlastních úloh (808 matematických a 194 českých, včetně akademických úloh; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
@@ -46,3 +46,7 @@ Miko: original animated SVG robot with idle, wave, think, happy and supportive s
 ## Adventure World 1.5
 
 12 illustrated SVG worlds, 5 cosmetic skins, crystals earned once per independently correct question after upgrade, first boss victory bonus and weekly reward (20 unique correct questions, four completed lessons, one boss win). Bosses require both academy lessons in topic at two stars and 8/10 independent correct answers; practice remains open. Optional local Web Audio effects and Czech speech synthesis when a Czech voice is available; disabled by default, speech only on request in lessons. Interactive rectangle, fraction and linear relationship labs. 336 added original tasks (288 mathematical variants of 24 templates and 48 Czech items); total 1002 including 36 academy tasks. Existing fixed model exams A–D retain original question pools. No paid content, external accounts or real currency. Models not calibrated to official CERMAT. Progress stays local. Browser/audio/PWA behavior must be verified on device.
+
+## Learning Intelligence 1.6
+
+24 separate original diagnostic items (two per topic), no XP or crystals, local resumable answer sheet and delayed feedback. Topic readiness uses up to 20 most recently answered distinct training items since v1.6, independent correctness and minimum sample sizes. Diagnostic results inform coaching for topics with insufficient recent evidence; distractor-linked or numeric error hypotheses, not a diagnosis of the learner's reasoning. Six step-by-step illustrated math examples, eight format-specific practice modes using existing tasks, targeted review and links to official JPZ specifications. The existing 1002 training questions and fixed models A–D are unchanged. No calibrated CERMAT prediction or automatic construction/procedure grading. Local storage only.
