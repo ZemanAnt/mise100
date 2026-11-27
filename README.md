@@ -1,4 +1,4 @@
-# Mise 100 – Přijímačky 2027 | v1.6.0 Miko Learning Intelligence
+# Mise 100 – Přijímačky 2027 | v1.7.0 CERMAT Mastery
 
 Samostatná statická webová aplikace pro žáky 9. třídy. 1 002 vlastních úloh (808 matematických a 194 českých, včetně akademických úloh; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
@@ -50,3 +50,9 @@ Miko: original animated SVG robot with idle, wave, think, happy and supportive s
 ## Learning Intelligence 1.6
 
 24 separate original diagnostic items (two per topic), no XP or crystals, local resumable answer sheet and delayed feedback. Topic readiness uses up to 20 most recently answered distinct training items since v1.6, independent correctness and minimum sample sizes. Diagnostic results inform coaching for topics with insufficient recent evidence; distractor-linked or numeric error hypotheses, not a diagnosis of the learner's reasoning. Six step-by-step illustrated math examples, eight format-specific practice modes using existing tasks, targeted review and links to official JPZ specifications. The existing 1002 training questions and fixed models A–D are unchanged. No calibrated CERMAT prediction or automatic construction/procedure grading. Local storage only.
+
+## CERMAT Mastery 1.7
+
+Four verified official 2025 regular-term tests added (12 direct test sets total); source archive https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf.html . Three original grid construction exercises with selectable points, line, segment and circle tools and geometric checks; not full freehand CAD or official marking. Three original long texts with 15 comprehension tasks plus six algebra/fraction/geometry/word tasks. Twenty-minute adaptive repair tests using distinct question families, local saved answers, marking for return and delayed feedback. Fixed model exam question pools unchanged. Original official scoring remains manual. No predicted JPZ score. 
+
+Content audit: structural validation of all 1,023 training items (including 36 academy questions), unique IDs, options and expected answer; independent recalculation of 776 original arithmetic/template/coordinate tasks, no mismatches. No exact duplicate question/option/passage groups in the core bank. This does not constitute a complete expert linguistic or pedagogical review. Mixed repair test chooses two topics per subject. Geometry exercises use integer-grid snapping, checks for required circles, lines, segments and points. Four official 2025 tests linked from the official archive, remaining years via archive links.
