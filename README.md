@@ -74,3 +74,8 @@ Regression smoke suite: `node tests/smoke.cjs`. Checks migration, question integ
 
 ## CERMAT Exam Simulator 2.1
 32 directly linked official tests: all regular and replacement dates 2023–2026; older years via CERMAT archive. One separate fixed 16-group math and 30-group Czech simulation, 50 points per subject, own explicit independent subanswer weights, 70/60 minutes, local persistent draft and delayed feedback, item and format loss analysis. Six new multi-step math items and three adapted open Czech prompts in simulator only; other items selected from existing bank. No official marking of written procedures, no calibrated prediction. Adaptive weekly study plan to 12 April 2027; settings and history local. Legacy bank and A–D unchanged.
+
+## Master Teacher 2.2
+12 original guided lessons (six math, six Czech), three checked steps each, four visual types and two original extended reading passages; local resumable progress, explicit solution reveal and error-based recommendations without XP inflation. Two additional fixed simulator variants per subject (B/C), 16 math and 30 Czech groups each, 50 points per subject, distinct bank sources across A/B/C, own partial scoring. A remains unchanged and legacy history/drafts without variant are treated as A. New variants use previously existing training questions; not independently calibrated. No full pedagogical or linguistic review is claimed.
+
+Master Teacher regression tests verify all 36 guided steps, incorrect response and reveal, stored lesson resume, six 50-point simulator models, prior A scoring and timer guards. The guided lessons are separate from the 1,047-item core training bank. Full expert review remains outstanding.

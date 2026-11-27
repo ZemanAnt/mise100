@@ -36,3 +36,6 @@ body.academy-theme{color-scheme:light;--fg:#183653;--muted:#526b81;--accent:#176
 
 /* Exam Simulator 2.1 */
 .sim-top{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:8px;background:#e5f3ff;border:1px solid #b8d3e7;border-radius:12px;color:#183653}.sim-top b{font-size:23px;font-variant-numeric:tabular-nums}.sim-nav{grid-template-columns:repeat(6,minmax(0,1fr))}.sim-part{min-width:0;margin:12px 0;padding:12px 8px;border:1px solid #c1d9e8;border-radius:12px}.sim-part legend{font-weight:750;color:#183653;max-width:100%;overflow-wrap:anywhere;padding:0 6px}.sim-part .ac-options{margin:4px 0}.sim-part button[aria-pressed=true],[data-sim-flag][aria-pressed=true]{border:2px solid #176ba8;background:#dceeff;color:#183653}.sim-explanation{white-space:pre-wrap}.sim-top button{font-size:12px}.sim-part .ma-answer{font-size:17px}@media(max-width:350px){.sim-nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/* Master Teacher */
+.mt-rule{border-color:#9bbddd}.mt-feedback{background:#e5f3ff;color:#183653;border:1px solid #a9c7d7;border-radius:12px;padding:12px;line-height:1.55}.mt-visual{animation:int-enter .35s ease-out}.mt-rule .ac-options button{min-height:48px}@media(prefers-reduced-motion:reduce){.mt-visual{animation:none}}
