@@ -45,3 +45,6 @@ body.academy-theme{color-scheme:light;--fg:#183653;--muted:#526b81;--accent:#176
 
 /* Intelligent Tutor */
 .t24-chat{display:grid;gap:10px;margin:12px 0}.t24-miko{display:flex;align-items:center;gap:10px;background:#e5f3ff;border-radius:14px;padding:10px;color:#183653}.t24-miko svg{width:64px;flex-shrink:0}.t24-bubble{border:1px solid #b9d4e8;border-radius:14px;padding:10px 12px;max-width:90%;background:#eef7ff;color:#183653;overflow-wrap:anywhere}.t24-bubble.student{justify-self:end;background:#fff0cc;border-color:#dfbd70}.t24-bubble p{margin:4px 0;white-space:pre-wrap}.t24-bubble b{font-size:12px}.t24-chat+.ac-options button{min-height:48px}
+
+/* Ultimate Exam Preparation */
+.u26-check{display:flex;align-items:center;gap:8px;min-height:44px}.u26-check input{width:20px;height:20px;flex:none}.pro-result label{flex-basis:100%}.pro-result select{max-width:100%}
