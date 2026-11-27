@@ -1,8 +1,12 @@
-# Mise 100 – Přijímačky 2027 | v1.0.0
+# Mise 100 – Přijímačky 2027 | v1.1.0 Smart Learning
 
-Samostatná statická webová aplikace pro žáky 9. třídy. 154 vlastních úloh (110 matematika, včetně 96 variant šesti šablon, a 44 čeština), 12 témat, denní mise, opakování chyb, XP, historie, 20úlohový Boss test (30 min). Bez závislostí, účtů a poplatků za AI. Nejde o oficiální aplikaci CERMAT ani o plnou simulaci JPZ.
+Samostatná statická webová aplikace pro žáky 9. třídy. 586 vlastních úloh (470 matematických, z nichž 360 nových jsou varianty 18 šablon; 116 českých). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
-## Nasazení – Cloudflare Pages (Git integration)
+## Nasazení – Cloudflare Workers (aktuální produkce)
+
+Repozitář je propojený s Cloudflare Workers. Příkaz `npx wrangler deploy`, kořen `/`, produkční větev `main`, bez build příkazu. Konfigurace `wrangler.jsonc` a `.assetsignore` jsou již v repozitáři. Produkční adresa: https://mise100.zeman-ant28.workers.dev/
+
+## Alternativní nasazení – Cloudflare Pages (Git integration)
 
 1. V Cloudflare Dashboard otevři Workers & Pages a vytvoř nový projekt Pages přes připojení GitHubu.
 2. Vyber repozitář ZemanAnt/mise100 a produkční větev main.
@@ -23,4 +27,6 @@ Pokrok je uložen v localStorage konkrétního prohlížeče/originu; není auto
 
 ## Omezení
 
-Zkrácené modelové testy, základní obtížnost a omezená variabilita generovaných matematických šablon. Zatím bez rýsovacích úloh, komplexních grafů, autentického bodování CERMAT, serverové synchronizace a adaptivního stupňování obtížnosti. Rozhraní používá barvy společně se symboly a textem. Instalaci a offline režim ověř po nasazení.
+Modely jsou vlastní tréninkové úlohy s vlastním bodováním bez dílčích bodů; nejsou totožné s CERMAT a jejich skóre není predikce přijetí. Obtížnost je pravidlová, odhadovaná ze samostatně zvládnutých posledních odpovědí, nikoli AI ani psychometricky kalibrovaná. Geometrie zahrnuje schémata a dotykový výběr bodů, nikoli kompletní rýsování kružítkem a pravítkem. Rodičovský přehled je lokální, ne vzdálený účet. Rozpracovaný model se ukládá do sessionStorage, návrat po úplném zavření prohlížeče není zaručen. Termíny JPZ: https://prijimacky.cermat.gov.cz/menu/jednotna-prijimaci-zkouska/prihlasky-na-ss.html .
+
+Verze PWA má verzované JS/CSS zdroje, nový service worker a zachovává klíč localStorage `mise100-v1`. Ověř instalaci, aktualizaci a offline režim na skutečném zařízení po nasazení.
