@@ -1,6 +1,6 @@
-# Mise 100 – Přijímačky 2027 | v1.1.0 Smart Learning
+# Mise 100 – Přijímačky 2027 | v1.2.0 Exam Intelligence – Game UI Plus
 
-Samostatná statická webová aplikace pro žáky 9. třídy. 586 vlastních úloh (470 matematických, z nichž 360 nových jsou varianty 18 šablon; 116 českých). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
+Samostatná statická webová aplikace pro žáky 9. třídy. 630 vlastních úloh (502 matematických a 128 českých; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
 ## Nasazení – Cloudflare Workers (aktuální produkce)
 
@@ -30,3 +30,7 @@ Pokrok je uložen v localStorage konkrétního prohlížeče/originu; není auto
 Modely jsou vlastní tréninkové úlohy s vlastním bodováním bez dílčích bodů; nejsou totožné s CERMAT a jejich skóre není predikce přijetí. Obtížnost je pravidlová, odhadovaná ze samostatně zvládnutých posledních odpovědí, nikoli AI ani psychometricky kalibrovaná. Geometrie zahrnuje schémata a dotykový výběr bodů, nikoli kompletní rýsování kružítkem a pravítkem. Rodičovský přehled je lokální, ne vzdálený účet. Rozpracovaný model se ukládá do sessionStorage, návrat po úplném zavření prohlížeče není zaručen. Termíny JPZ: https://prijimacky.cermat.gov.cz/menu/jednotna-prijimaci-zkouska/prihlasky-na-ss.html .
 
 Verze PWA má verzované JS/CSS zdroje, nový service worker a zachovává klíč localStorage `mise100-v1`. Ověř instalaci, aktualizaci a offline režim na skutečném zařízení po nasazení.
+
+## Exam Intelligence 1.2
+
+Osm originálních českých testů CERMAT z roku 2026 pro čtyřleté obory (oba řádné i náhradní termíny, oba předměty). Přímé odkazy na zadání, arch a klíč z oficiálního archivu. Oficiální TAU, archiv dalších ročníků a specifikace 2026/2027. Místní časomíra 70/60 minut přetrvá při obnovení stránky, výsledky 0–50 se zapisují ručně podle oficiálního klíče a odděleně od herních modelů. Součty posledních pokusů stejného termínu jsou do 100 bodů. PDF nejsou zkopírovány do repozitáře; pro otevření online zdrojů je třeba internet. Automatické hodnocení originálních testů ani úplné digitální rýsování nejsou implementovány. Přidáno 44 vlastních náročnějších tréninkových úloh (32 matematických variant čtyř šablon, 12 českých). Zachováno úložiště mise100-v1. Odkazy ověřeny 27. 11. 2026.
