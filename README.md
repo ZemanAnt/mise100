@@ -1,6 +1,6 @@
-# Mise 100 – Přijímačky 2027 | v1.4.0 Personal Coach
+# Mise 100 – Přijímačky 2027 | v1.5.0 Adventure World
 
-Samostatná statická webová aplikace pro žáky 9. třídy. 630 vlastních úloh (502 matematických a 128 českých; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
+Samostatná statická webová aplikace pro žáky 9. třídy. 1 002 vlastních úloh (808 matematických a 194 českých, včetně akademických úloh; část tvoří šablonové varianty). 12 témat, adaptivní trénink ve třech stupních, interaktivní souřadnicová síť, schémata a grafy, šest sektorů, 17 odznaků, dvě pevné modelové varianty A/B (16 matematických a 30 českých úloh v každé; 70/60 minut; 50+50 bodů s vlastním hodnocením), rodičovský přehled a odpočet do 12. dubna 2027. Bez závislostí, účtů a poplatků za AI.
 
 ## Nasazení – Cloudflare Workers (aktuální produkce)
 
@@ -42,3 +42,7 @@ Osm originálních českých testů CERMAT z roku 2026 pro čtyřleté obory (ob
 ## Personal Coach 1.4
 
 Miko: original animated SVG robot with idle, wave, think, happy and supportive states; respects prefers-reduced-motion. Local rule-based recommendations from at least five responses, recent independent performance, overdue review and selected subject focus. Editable 10/20/30 minute daily plan (rolling seven days to 12 April 2027; test sessions separate), 12 worked mini-lessons, targeted five-question practice without bypassing academy unlocks, two more difficult fixed model variants C/D with 16 mathematics or 30 Czech questions and 50 points per subject, checkpoint history and same-variant comparisons. Original CERMAT materials and prior XP/history remain separate and preserved. No generative AI, no admissions prediction; fixed variants can be learned through repetition. Local data only. Browser/PWA runtime must be verified after deployment.
+
+## Adventure World 1.5
+
+12 illustrated SVG worlds, 5 cosmetic skins, crystals earned once per independently correct question after upgrade, first boss victory bonus and weekly reward (20 unique correct questions, four completed lessons, one boss win). Bosses require both academy lessons in topic at two stars and 8/10 independent correct answers; practice remains open. Optional local Web Audio effects and Czech speech synthesis when a Czech voice is available; disabled by default, speech only on request in lessons. Interactive rectangle, fraction and linear relationship labs. 336 added original tasks (288 mathematical variants of 24 templates and 48 Czech items); total 1002 including 36 academy tasks. Existing fixed model exams A–D retain original question pools. No paid content, external accounts or real currency. Models not calibrated to official CERMAT. Progress stays local. Browser/audio/PWA behavior must be verified on device.
