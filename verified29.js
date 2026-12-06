@@ -6,7 +6,7 @@ const verified29=(()=>{
  let b=1000+200*i,p=5*(1+i%6),r=10+5*(i%4),end=b*(100-p)*(100-r)/10000;
  add('discount-'+i,'frac','M4',`Cena ${b} Kč se sníží o ${p} % a potom o ${r} % z nové ceny. Jaká je konečná cena v Kč?`,end,'Slevy počítej postupně.',`${b} × ${(100-p)/100} × ${(100-r)/100} = ${end} Kč.`,x=>Math.abs(x-(b-b*p/100)-( -(b-b*p/100)*r/100))<1e-8);
  let x=i-15,k=3+i%5,l=i+7,m=k-1,n=x+l;
- add('equation-'+i,'eq','M6',`Vyřeš rovnici ${k}x + ${l} = ${m}x + ${n}.`,x,'Odečti členy s x na jedné straně.',`(${k} − ${m})x = ${n} − ${l}; x = ${x}.`,v=>k*v+l===m*v+n);
+ add('equation-'+i,'eq','M6',`Vyřeš rovnici ${k}x + ${l} = ${m}x ${n<0?'− '+Math.abs(n):'+ '+n}.`,x,'Odečti členy s x na jedné straně.',`(${k} − ${m})x = ${n<0?'('+n+')':n} − ${l}; x = ${x}.`,v=>k*v+l===m*v+n);
  let a=i+3,c=2*i+5,s=a+c,total=2*a+3*c;
  add('system-'+i,'eq','M7',`Platí x + y = ${s} a 2x + 3y = ${total}. Urči y.`,c,'Odečti dvojnásobek první rovnice.',`y = ${total} − 2 × ${s} = ${c}.`,v=>2*(s-v)+3*v===total);
  let f=i+2,g=i+5;
